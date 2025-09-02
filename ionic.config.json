@@ -1,0 +1,7 @@
+{
+  "name": "cameraPlugin",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
